@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.31559zs.cn/sitemap.xml
